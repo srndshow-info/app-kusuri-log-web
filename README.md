@@ -7,7 +7,7 @@
 | カテゴリ | アプリ |
 | 状態 | 使える |
 | 作る環境 | Mac（Dev） |
-| 公開 | 公開（https://kk-corder.github.io/app-kusuri-log-web/） |
+| 公開 | 公開（https://srndshow-info.github.io/app-kusuri-log-web/） |
 
 ## 何か
 
